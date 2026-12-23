@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="218" viewBox="0 0 1000 218" role="img" aria-label="Mohd Anish — Laravel Backend Developer">
+<rect width="1000" height="218" rx="18" fill="#091c32"/>
+<g fill="none" stroke="#2dd4bf" stroke-width="2" opacity=".55">
+<path d="M720 0v60l90 90h190M810 0v35l65 65h125M665 218v-88l45-45M910 218v-33h90"/>
+<circle cx="710" cy="85" r="6"/><circle cx="875" cy="100" r="6" fill="#2dd4bf"/><circle cx="810" cy="150" r="6" fill="#2dd4bf"/></g>
+<text x="50" y="101" font-family="Arial,sans-serif" font-weight="700" font-size="67" fill="#f8fafc">Mohd Anish</text>
+<defs><clipPath id="type"><rect x="50" y="120" width="520" height="60"><animate attributeName="width" values="0;19;38;57;76;95;114;133;152;171;190;209;228;247;266;285;304;323;342;361;380;399;418;437;456;475;494" dur="1.6s" fill="freeze" calcMode="discrete"/></rect></clipPath></defs>
+<text x="50" y="162" clip-path="url(#type)" font-family="monospace" font-size="31" fill="#5eead4">Laravel Backend Developer_</text>
+</svg>
