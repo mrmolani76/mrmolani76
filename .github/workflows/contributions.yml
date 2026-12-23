@@ -24,11 +24,40 @@ jobs:
           outputs: |
             assets/snake.svg?color_snake=%230f766e
             assets/snake-dark.svg?palette=github-dark&color_snake=%232dd4bf
+      - name: Chart weekly active days
+        shell: python
+        run: |
+          from xml.etree import ElementTree as ET
+          from pathlib import Path
+          from collections import defaultdict
+
+          weeks = defaultdict(list)
+          for rect in ET.parse('assets/snake.svg').iter('{http://www.w3.org/2000/svg}rect'):
+              classes = rect.get('class', '').split()
+              if classes and classes[0] == 'c':
+                  weeks[int(rect.get('x'))].append(len(classes) > 1)
+
+          days = [sum(weeks[x]) for x in sorted(weeks)[:-1] if len(weeks[x]) == 7][-12:]
+          if len(days) != 12:
+              raise ValueError('Expected 12 complete weeks in the snake calendar')
+
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="880" height="242" viewBox="0 0 880 242">',
+                 '<rect width="880" height="242" rx="12" fill="#101c32"/>',
+                 '<g font-family="sans-serif" fill="#eff6ff">',
+                 '<text x="30" y="38" font-size="21" font-weight="bold">Days with contributions</text>',
+                 f'<text x="850" y="38" text-anchor="end" fill="#5eead4" font-size="17">{sum(days)} active days in 12 full weeks</text>',
+                 '<path d="M30 193H850" stroke="#58728a"/>']
+          for i, n in enumerate(days):
+              x, y = 55 + 70*i, 193 - 15*n
+              svg.append(f'<rect x="{x-20}" y="{y}" width="40" height="{15*n}" rx="5" fill="#2dd4bf"/>')
+              svg.append(f'<text x="{x}" y="{y-9}" text-anchor="middle" font-size="17">{n}</text>')
+          svg.append('<text x="30" y="222" fill="#bed2e8">12 weeks ago</text><text x="850" y="222" text-anchor="end" fill="#bed2e8">Last week</text></g></svg>')
+          Path('assets/activity.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
       - name: Save generated artwork
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add assets/snake.svg assets/snake-dark.svg
+          git add assets/activity.svg assets/snake.svg assets/snake-dark.svg
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
