@@ -1,71 +1,62 @@
-# Hi, I'm Anish 👋
+![Mohd Anish — Laravel Backend Developer](assets/banner.svg)
 
-### Full-Stack Developer | Laravel • Vue.js • Nuxt.js
+<p align="center">
+  <strong>SaaS Builder · DevOps Enthusiast · Jodhpur, India</strong><br><br>
+  <a href="https://www.mohdanish.me/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohd-anish-23096635a/">LinkedIn</a> ·
+  <a href="https://nexro.me/">Nexro</a>
+</p>
 
-I build modern web applications, SaaS products, and business solutions — with a strong focus on clean architecture, Docker-first delivery, and AI-assisted engineering workflows.
+## About me
 
----
+I build Laravel applications for retailers and pharmaceutical quality teams. My work ranges from keeping stock levels in sync with invoices to tracking who approved a document and when.
 
-### 💻 What I Work With
+I’m building **[Nexro](https://nexro.me/)**, a multi-tenant inventory and billing platform. I also manage its self-hosted infrastructure and automate deployments with Docker and GitHub Actions.
 
-- **Backend:** PHP, Laravel
-- **Frontend:** Vue.js, Nuxt.js, JavaScript, TypeScript
-- **Database:** MySQL, MariaDB, PostgreSQL
-- **DevOps:** Git, Docker, GitHub Actions
-- **AI:** Claude / Cursor agent workflows, automation, AI-assisted delivery
+## Tech stack
 
----
+| Area | Tools |
+| --- | --- |
+| **Backend** | ![PHP and Laravel](https://skillicons.dev/icons?i=php,laravel) |
+| **Database & caching** | ![MySQL](https://img.shields.io/badge/MySQL-275777?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B52C21?style=for-the-badge&logo=redis&logoColor=white) |
+| **Frontend** | ![Vue, Nuxt, JavaScript, TypeScript, Tailwind CSS and Vuetify](https://skillicons.dev/icons?i=vue,nuxtjs,js,ts,tailwind,vuetify&perline=3) |
+| **Infrastructure** | ![Docker, Nginx, Ubuntu, GitHub Actions and Cloudflare](https://skillicons.dev/icons?i=docker,nginx,ubuntu,githubactions,cloudflare&perline=3) |
+| **Development** | ![Git, GitHub, VS Code, Postman and Bash](https://skillicons.dev/icons?i=git,github,vscode,postman,bash&perline=3) |
 
-### 🛠️ Tech Stack
+## Laravel backend expertise
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+- **APIs and permissions** — REST APIs, tenant isolation, role-based access, policies and gates
+- **Data integrity** — Eloquent query optimization, database transactions and audit trails
+- **Background processing** — Redis, queued jobs, scheduled tasks, events and listeners
+- **Real-time features** — WebSockets and in-app notifications
+- **Testing and delivery** — PHPUnit, Playwright and continuous integration
 
----
+## Featured projects
 
-### 🤖 AI-Assisted Development
+| Project | What I built |
+| --- | --- |
+| **[Nexro](https://nexro.me/)** | Inventory, purchasing, invoicing and reporting for retailers. Built with Laravel, Nuxt, MySQL and Redis. |
+| **Mountain Tourism Platform** | A tourism application with a Laravel API and Nuxt frontend, running behind Nginx in Docker. |
+| **[Personal portfolio](https://www.mohdanish.me/)** | A Nuxt and Supabase site where visitors can explore my software projects and creative work. |
 
-I use **Claude** and **Cursor** as day-to-day coding partners — not for shortcuts, but for faster, more disciplined delivery.
+## AI and automation
 
-- Agent rules, project playbooks, and structured work tracking
-- Feature delivery with test → triage → fix loops
-- PHPUnit + Playwright flows with AI-assisted debugging
-- Docker and CI/CD hygiene kept in the loop
-- Exploring AI integrations and developer automation
+I’m exploring how retrieval-augmented generation (RAG) and local language models can answer questions using product documentation. I also experiment with multi-agent workflows for planning, coding, testing and reviewing changes.
 
-**Goal:** ship real products faster, without skipping tests, reviews, or ops discipline.
+## GitHub activity
 
----
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=mrmolani76&show_icons=true&theme=tokyonight)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrmolani76&layout=compact&theme=tokyonight)
 
-### 🚀 Featured Projects
+![Contribution streak](https://streak-stats.demolab.com?user=mrmolani76&theme=tokyonight)
 
-- **Inventory Management System**  
-  Multi-tenant inventory and stock management SaaS (Laravel + Vue), with Docker, CI, and AI-assisted development workflows.
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mrmolani76&theme=tokyo-night)
 
-- **Developer Portfolio**  
-  [mohdanish.me](https://www.mohdanish.me/)
-
----
-
-### 🔗 Links
-
-- 🌐 [Portfolio](https://www.mohdanish.me/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohd-anish-23096635a/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+  <img src="./assets/snake.svg" alt="Animated contribution history">
+</picture>
 
 ---
 
-### 📌 Currently Exploring
-
-- Multi-tenant SaaS architecture
-- AI agent workflows for software teams
-- Better DX with Docker + GitHub Actions
+[Connect on LinkedIn](https://www.linkedin.com/in/mohd-anish-23096635a/) · [Visit my portfolio](https://www.mohdanish.me/)
