@@ -50,7 +50,7 @@ I’m exploring how retrieval-augmented generation (RAG) and local language mode
 
 ![Contribution streak](https://streak-stats.demolab.com?user=mrmolani76&theme=tokyonight)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mrmolani76&theme=tokyo-night)
+![Days with contributions over the last 12 full weeks](assets/activity.svg)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
