@@ -43,20 +43,6 @@ I’m building **[Nexro](https://nexro.me/)**, a multi-tenant inventory and bill
 
 I’m exploring how retrieval-augmented generation (RAG) and local language models can answer questions using product documentation. I also experiment with multi-agent workflows for planning, coding, testing and reviewing changes.
 
-## GitHub activity
-
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=mrmolani76&show_icons=true&theme=tokyonight)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrmolani76&layout=compact&theme=tokyonight)
-
-![Contribution streak](https://streak-stats.demolab.com?user=mrmolani76&theme=tokyonight)
-
-![Days with contributions over the last 12 full weeks](assets/activity.svg)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
-  <img src="./assets/snake.svg" alt="Animated contribution history">
-</picture>
-
 ---
 
 [Connect on LinkedIn](https://www.linkedin.com/in/mohd-anish-23096635a/) · [Visit my portfolio](https://www.mohdanish.me/)
