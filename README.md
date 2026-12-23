@@ -9,7 +9,7 @@
 
 ## About me
 
-I build Laravel applications for retailers and pharmaceutical quality teams. My work ranges from keeping stock levels in sync with invoices to tracking who approved a document and when.
+I build Laravel applications for retailers, with a focus on inventory management and billing.
 
 I’m building **[Nexro](https://nexro.me/)**, a multi-tenant inventory and billing platform. I also manage its self-hosted infrastructure and automate deployments with Docker and GitHub Actions.
 
